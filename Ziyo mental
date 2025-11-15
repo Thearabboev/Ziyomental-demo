@@ -1,0 +1,138 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ziyo Mental — Demo Version</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #222;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #34495e;
+      padding: 10px;
+      gap: 25px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      padding: 60px;
+      text-align: center;
+      background: #ecf0f1;
+    }
+    .hero h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+    .section {
+      padding: 40px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .course-card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+    }
+    .teacher-card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #2c3e50;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ziyo Mental — Demo Version</h1>
+    <p>O'quv markazi uchun demo ko‘rinishdagi sayt</p>
+  </header>  <nav>
+    <a href="#courses">Kurslar</a>
+    <a href="#teachers">Ustozlar</a>
+    <a href="#pricing">Narxlar</a>
+    <a href="#contact">Aloqa</a>
+  </nav>  <section class="hero">
+    <h1>Zamonaviy o‘quv markazi demo sayti</h1>
+    <p>Arab tili, Ingliz tili, Mental arifmetika — barchasi bir joyda.</p>
+  </section>  <section id="courses" class="section">
+    <h2>Kurslar</h2><div class="course-card">
+  <h3>Arab tili (Boshlang‘ich)</h3>
+  <p><strong>Haftada:</strong> 3 marta</p>
+  <p><strong>Soatlar:</strong> 15:00 – 17:00</p>
+  <p><strong>Davomiylik:</strong> 3 oy</p>
+  <p><strong>Ustoz:</strong> Dilshod Ustoz</p>
+</div>
+
+<div class="course-card">
+  <h3>Ingliz tili (Standart)</h3>
+  <p><strong>Haftada:</strong> 2 marta</p>
+  <p><strong>Soatlar:</strong> 10:00 – 12:00</p>
+  <p><strong>Davomiylik:</strong> 4 oy</p>
+  <p><strong>Ustoz:</strong> Malika Opa</p>
+</div>
+
+<div class="course-card">
+  <h3>Mental Arifmetika</h3>
+  <p><strong>Haftada:</strong> 3 marta</p>
+  <p><strong>Soatlar:</strong> 14:00 – 16:00</p>
+  <p><strong>Davomiylik:</strong> 2 oy</p>
+  <p><strong>Ustoz:</strong> Sherzod Ustoz</p>
+</div>
+
+  </section>  <section id="teachers" class="section">
+    <h2>Ustozlar</h2><div class="teacher-card">
+  <h3>Dilshod Ustoz</h3>
+  <p>Arab tili — 5 yillik tajriba</p>
+</div>
+
+<div class="teacher-card">
+  <h3>Malika Opa</h3>
+  <p>Ingliz tili — 3 yillik tajriba</p>
+</div>
+
+<div class="teacher-card">
+  <h3>Sherzod Ustoz</h3>
+  <p>Mental Arifmetika — 4 yillik tajriba</p>
+</div>
+
+  </section>  <section id="pricing" class="section">
+    <h2>Narxlar</h2><div class="course-card">
+  <p><strong>Arab tili:</strong> 300 000 so‘m / oy</p>
+  <p><strong>Ingliz tili:</strong> 280 000 so‘m / oy</p>
+  <p><strong>Mental Arifmetika:</strong> 350 000 so‘m / oy</p>
+</div>
+
+  </section>  <section id="contact" class="section">
+    <h2>Aloqa</h2>
+    <p><strong>Telefon:</strong> +998 90 123 45 67</p>
+    <p><strong>Telegram:</strong> @demo_account</p>
+    <p><strong>Instagram:</strong> @demo_page</p>
+    <p><strong>Manzil:</strong> Toshkent shahri, Chilonzor</p>
+  </section>  <footer>
+    <p>© 2025 Ziyo Mental — Demo</p>
+  </footer>
+</body>
+</html>
